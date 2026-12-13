@@ -72,13 +72,30 @@ header.site .name {
 /* Links with a dot between each, like the meta lines, underlined so they read as links. */
 header.site nav {
 	display: flex;
+	align-items: center;
 	gap: 0.5rem;
 	color: var(--muted);
 }
 
 header.site nav a {
 	color: var(--muted);
+	text-decoration-thickness: 1px;
 	text-underline-offset: 0.2em;
+}
+
+/*
+ * LinkedIn and X are icons in the link's color. An underline only draws under text, so each
+ * icon gets a border instead, placed where the text links' underline falls: the icon sits on
+ * the baseline like a capital letter, and the border is 0.2em below it.
+ */
+header.site nav svg {
+	box-sizing: content-box;
+	width: var(--size);
+	height: var(--size);
+	padding-bottom: 0.2em;
+	border-bottom: 1px solid currentColor;
+	vertical-align: calc(-0.2em - 1px);
+	fill: currentColor;
 }
 
 header.site nav a:hover,
