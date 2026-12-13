@@ -15,6 +15,8 @@ As agentic adoption grows, the conversation is moving beyond how to build an eff
 
 **The Riemann Hypothesis:** Last month, OpenAI used a swarm of about 10,000 agents to attack hard open math problems, including Navier–Stokes. I'm no mathematician, and fluid dynamics isn't my area of expertise, but I've long been fascinated by the Riemann Hypothesis. At its heart is a mystery: how often do prime numbers appear as numbers grow larger? In August, Claude raised the proven share of cases that follow Riemann's prediction from at least 42% to at least 67%. More recently, OpenAI published a claimed proof that rules out counterexamples beyond a certain boundary, significantly narrowing the space where they might exist. The full Riemann Hypothesis remains unproven, and my instinct tells me it's true, but who knows? We built much of our understanding of fluid dynamics around Navier–Stokes, but OpenAI's claimed Navier–Stokes result suggests that understanding is incomplete[^math].
 
+*Update, November 2026:* The Riemann Hypothesis has been proven and formally verified[^rh-proof]. Super exciting! Now I'm waiting for a simplified proof that I can have some understanding of.
+
 [^gossip]: Wikipedia: [Gossip protocol](https://en.wikipedia.org/wiki/Gossip_protocol). Amazon S3 uses it to spread server state.
 
 [^kiro-flock]: AWS Architecture Blog: [Scaling patterns for self-organizing multi-agent clusters with Kiro](https://aws.amazon.com/blogs/architecture/scaling-patterns-for-self-organizing-multi-agent-clusters-with-kiro/) (kiro-flock, August 2026).
@@ -28,3 +30,5 @@ As agentic adoption grows, the conversation is moving beyond how to build an eff
 [^research-system]: Anthropic Engineering: [How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) (June 2025).
 
 [^math]: Wikipedia: [Navier–Stokes equations](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) and [Riemann hypothesis](https://en.wikipedia.org/wiki/Riemann_hypothesis). Recent results from the labs: [1](https://openai.com/index/navier-stokes-solution/), [2](https://www.anthropic.com/research/riemann-zeta), [3](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026).
+
+[^rh-proof]: Wikipedia: [Alpöge's proof of the Riemann hypothesis](https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis). Levent Alpöge announced it on November 20, 2026, with help from Claude, and the Lean community verified it the next day.
