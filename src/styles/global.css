@@ -349,8 +349,9 @@ a[data-footnote-ref] {
 	text-decoration: none;
 }
 
+/* \2060 is an invisible joiner: it keeps a marker on the same line as the word before it. */
 a[data-footnote-ref]::before {
-	content: '[';
+	content: '\2060[';
 }
 
 a[data-footnote-ref]::after {
