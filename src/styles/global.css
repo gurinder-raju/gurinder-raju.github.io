@@ -309,6 +309,21 @@ figure.slides figcaption {
 	margin-top: 0.5rem;
 }
 
+/* A post built around a film leaves its hero out, so the film is the only picture on the page.
+   The hero image is still the post's link preview. */
+article:has(> figure.film) img.hero {
+	display: none;
+}
+
+/* The text then starts as far below the date as a hero would, and the film sits closer to it. */
+article:has(> figure.film) > img.hero + :is(p, h2) {
+	margin-top: 1.75rem;
+}
+
+figure.film {
+	margin-top: 1.5rem;
+}
+
 ul.books {
 	list-style: none;
 	padding: 0;
