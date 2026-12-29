@@ -96,5 +96,16 @@ const isCurrent = (href: string) => (href === '/' ? isHome : path.startsWith(hre
 		<footer class="site wrap">
 			<span class="name">© {siteName}</span> · Opinions here are my own, not those of any employer, past or present.
 		</footer>
+		{/* Cloudflare Web Analytics: counts page views without cookies. Built pages only, so it stays out of the dev server. */}
+		{
+			import.meta.env.PROD && (
+				<script
+					is:inline
+					type="module"
+					src="https://static.cloudflareinsights.com/beacon.min.js"
+					data-cf-beacon='{"token": "abc3c2130d8646dea01e051b4133ce9e"}'
+				/>
+			)
+		}
 	</body>
 </html>
