@@ -50,23 +50,21 @@ body {
 }
 
 header.site {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.25rem 1.25rem;
-	align-items: baseline;
-	justify-content: space-between;
 	padding-top: 2rem;
 	padding-bottom: 2.5rem;
 	font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 	font-size: 0.95rem;
 }
 
-header.site .name {
-	margin: 0;
-	font-size: inherit;
-	font-weight: 600;
-	color: var(--fg);
-	text-decoration: none;
+/* Read by screen readers and search engines, but not shown. */
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
 }
 
 /* Links with a dot between each, like the meta lines, underlined so they read as links. */
@@ -98,9 +96,15 @@ header.site nav svg {
 	fill: currentColor;
 }
 
-header.site nav a:hover,
+header.site nav a:hover {
+	color: var(--fg);
+}
+
+/* The page that's open: full-strength text, bold, on a heavier underline. */
 header.site nav a[aria-current='page'] {
 	color: var(--fg);
+	font-weight: 700;
+	text-decoration-thickness: 2px;
 }
 
 a {
